@@ -49,10 +49,12 @@ Each skill ships compiled outputs you can copy directly:
 <skill-name>/
 ├── SKILL.md                     ← canonical (use with Claude Code or Skillwright)
 └── compiled/
-    ├── .cursorrules             ← copy to your repo root for Cursor
-    ├── .windsurfrules           ← copy to your repo root for Windsurf / Devin
+    ├── cursor.mdc               ← copy to .cursor/rules/<skill-name>.mdc
+    ├── windsurf.md              ← copy to .windsurf/rules/<skill-name>.md
     └── copilot-instructions.md  ← copy to .github/copilot-instructions.md
 ```
+
+For Claude Code, copy the canonical file itself to `.claude/skills/<skill-name>/SKILL.md`.
 
 ## Format spec
 
@@ -80,6 +82,19 @@ tags:                        # for search and grouping
 ```
 
 The `compiled/` directory is generated from `SKILL.md` — edit the canonical file, not the compiled output.
+
+## Learn more
+
+Guides on the formats these skills compile to:
+
+- [Claude Code skills & SKILL.md](https://skillwright.app/blog/claude-code-skills-guide) — the canonical format used here
+- [Cursor rules](https://skillwright.app/blog/cursor-rules-guide) and [cursor rules examples by stack](https://skillwright.app/blog/cursor-rules-examples)
+- [Windsurf rules](https://skillwright.app/blog/windsurf-rules-guide)
+- [GitHub Copilot instructions](https://skillwright.app/blog/copilot-instructions-guide)
+- [SKILL.md vs CLAUDE.md vs .cursorrules vs AGENTS.md](https://skillwright.app/blog/ai-coding-rules-files-compared) — how the formats differ
+- [Manage AI coding rules across tools](https://skillwright.app/blog/manage-ai-rules-across-tools) — the drift problem this repo's app solves
+
+Browse these skills with descriptions and previews at [skillwright.app/templates](https://skillwright.app/templates).
 
 ## Contributing
 
